@@ -131,6 +131,25 @@ export const FONT_METADATA: Record<number, FontMetadata> = {
     local: true,
     fallback: true,
   },
+  [FONT_FAMILY.Consolas]: {
+    metrics: {
+      unitsPerEm: 2048,
+      ascender: 1521,
+
+      descender: -527,
+      lineHeight: 1.1,
+    },
+  },
+
+  [FONT_FAMILY.CascadiaCode]: {
+    metrics: {
+      unitsPerEm: 2048,
+      ascender: 1900,
+
+      descender: -480,
+      lineHeight: 1.1,
+    },
+  },
 };
 
 /** Unicode ranges defined by google fonts */
